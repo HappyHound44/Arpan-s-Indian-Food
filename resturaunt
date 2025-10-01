@@ -1,0 +1,193 @@
+echo "# Arpan-s-Indian-Food" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/HappyHound44/Arpan-s-Indian-Food.git
+git push -u origin main
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #f5f5f5;
+  padding: 20px;
+  text-align: center;
+}
+
+header img.flag {
+  max-width: 150px;
+  height: auto;
+}
+
+nav {
+  background-color: #333;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+}
+
+nav a:hover {
+  background-color: #555;
+}
+
+.main-banner {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 20px;
+}
+
+.menu-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.dish {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dish img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.dish .dish-info {
+  padding: 15px;
+}
+
+.dish .dish-info h3 {
+  margin: 0 0 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Arpan’s Indian Restaurant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <img class="flag" src="images/india-flag.jpg" alt="India Flag" />
+    <h1>Welcome to Arpan’s</h1>
+    <p>Authentic Indian Flavors in Every Bite</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <!-- you could add Contact, About, etc. -->
+  </nav>
+
+  <div class="content">
+    <img class="main-banner" src="images/butter-chicken.jpg" alt="Butter Chicken" />
+    <h2>Our Story</h2>
+    <p>
+      At Arpan’s, we bring you traditional Indian cuisine made with the finest spices and freshest ingredients. From creamy butter chicken to hearty vegetarian curries, we aim to delight your taste buds.
+    </p>
+
+    <h2>Featured Dish</h2>
+    <div class="dish">
+      <img src="images/chicken-curry.jpg" alt="Chicken Curry" />
+      <div class="dish-info">
+        <h3>Chicken Curry</h3>
+        <p>
+          Succulent pieces of chicken simmered in a rich tomato-onion gravy with a blend of aromatic spices. Served with steamed basmati rice or naan.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Arpan’s Indian Restaurant</p>
+  </footer>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Arpan’s Menu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <img class="flag" src="images/india-flag.jpg" alt="India Flag" />
+    <h1>Arpan’s Menu</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+  </nav>
+
+  <div class="content">
+    <h2>Our Dishes</h2>
+
+    <div class="menu-section">
+      <div class="dish">
+        <img src="images/butter-chicken.jpg" alt="Butter Chicken" />
+        <div class="dish-info">
+          <h3>Butter Chicken (Murgh Makhani)</h3>
+          <p>
+            Tender pieces of chicken cooked in a creamy tomato and cashew sauce with butter and aromatic spices. Mild to medium spiced.
+          </p>
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="images/chicken-curry.jpg" alt="Chicken Curry" />
+        <div class="dish-info">
+          <h3>Chicken Curry</h3>
+          <p>
+            A classic Indian chicken curry – juicy chicken in a spiced onion-tomato gravy with garam masala, ginger, garlic, and coriander.
+          </p>
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="images/aloo-gobi.jpg" alt="Aloo Gobi" />
+        <div class="dish-info">
+          <h3>Aloo Gobi</h3>
+          <p>
+            A vegetarian favorite — potatoes (aloo) and cauliflower (gobi) sautéed with turmeric, cumin, ginger, garlic, and a hint of chili.
+          </p>
+        </div>
+      </div>
+
+      <!-- Add more dishes similarly -->
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Arpan’s Indian Restaurant</p>
+  </footer>
+</body>
+</html>
